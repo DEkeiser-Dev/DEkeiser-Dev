@@ -11,6 +11,12 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/DEkeiser-Dev">
+    <img src="https://gh-heat.anishroy.com/api/DEkeiser-Dev/svg?colors=000000,1c0d40,351580,5122bf,702fff&darkMode=true&bg=000000&radius=4&borderWidth=1&borderColor=1c0d40" alt="GitHub Contributions">
+  </a>
+</p>
+
+<p align="center">
   <a href="https://www.youtube.com/channel/UC9P0w-mYzcRmdUkDf2m0jTg/">
     <img src="https://img.shields.io/badge/YouTube-702FFF?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube">
   </a>
@@ -26,11 +32,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/DEkeiser-Dev">
-    <img src="https://gh-heat.anishroy.com/api/DEkeiser-Dev/svg?colors=000000,1c0d40,351580,5122bf,702fff&darkMode=true&bg=000000&radius=4&borderWidth=1&borderColor=1c0d40" alt="GitHub Contributions">
-  </a>
+  <img src="./led_line.svg" width="100%" alt="LED divider">
 </p>
-
 ---
 
 ## 🧑‍💻 Sobre mí
