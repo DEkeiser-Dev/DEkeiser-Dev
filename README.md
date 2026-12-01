@@ -55,6 +55,15 @@ Desarrollo aplicaciones y proyectos para **Android, PC y Linux**.
   <img src="https://images.seeklogo.com/logo-png/51/2/krita-logo-png_seeklogo-510258.png" width="48" height="48" alt="Krita" />
 </p>
 
+<h3>🖌️ Diseño y edición</h3>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Inkscape-000000?style=for-the-badge&logo=inkscape&logoColor=white" alt="Inkscape" />
+  <img src="https://img.shields.io/badge/Audacity-000000?style=for-the-badge&logo=audacity&logoColor=white" alt="Audacity" />
+  <img src="https://img.shields.io/badge/MediBang_Paint-000000?style=for-the-badge" alt="MediBang Paint" />
+  <img src="https://img.shields.io/badge/GIMP-000000?style=for-the-badge&logo=gimp&logoColor=white" alt="GIMP" />
+</p>
+
 <p align="center">
   <img src="./led_line.svg" width="100%" alt="LED divider">
 </p>
