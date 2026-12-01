@@ -53,20 +53,20 @@ Desarrollo aplicaciones y proyectos para **Android, PC y Linux**.
     <img src="https://skillicons.dev/icons?i=blender&perline=12" />
   </a>
   <img src="https://images.seeklogo.com/logo-png/51/2/krita-logo-png_seeklogo-510258.png" width="48" height="48" alt="Krita" />
-  <img src="https://cdn.simpleicons.org/medibangpaint/00A0E9" width="48" height="48" alt="MediBang Paint" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/6/6d/Medibang_logo.svg" width="48" height="48" alt="MediBang Paint" />
 </p>
 
 <h2>🖌️ Diseño</h2>
 
 <p align="left">
-  <img src="https://cdn.simpleicons.org/inkscape/EA7600" width="48" height="48" alt="Inkscape" />
-  <img src="https://cdn.simpleicons.org/gimp/5C5543" width="48" height="48" alt="GIMP" />
+  <img src="https://media.inkscape.org/static/images/inkscape-logo.svg" width="48" height="48" alt="Inkscape" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/6/67/The_GIMP_icon_-_v3.0.svg" width="48" height="48" alt="GIMP" />
 </p>
 
 <h2>🎧 Audio</h2>
 
 <p align="left">
-  <img src="https://cdn.simpleicons.org/audacity/0000CC" width="48" height="48" alt="Audacity" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/f/f6/Audacity_Logo.svg" width="48" height="48" alt="Audacity" />
 </p>
 
 <p align="center">
