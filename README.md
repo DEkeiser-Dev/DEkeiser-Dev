@@ -130,12 +130,8 @@ Aplicación para medir la velocidad de clics por segundo (CPS), desarrollada con
   <img src="./led_line.svg" width="100%" alt="LED divider">
 </p>
 
+<h3 align="center">💜 Gracias por visitar mi perfil</h3>
+
 <p align="center">
-
-### 💜 Gracias por visitar mi perfil
-
-```text
-Code • Create • Animate • Repeat
-```
-
+  <code>Code • Create • Animate • Repeat</code>
 </p>
