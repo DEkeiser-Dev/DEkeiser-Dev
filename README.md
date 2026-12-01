@@ -58,43 +58,8 @@ Desarrollo aplicaciones y proyectos para <strong>Android, PC y Linux</strong>.
 
 ## 🛠️ Tecnologías y herramientas
 
-<h3 align="center">💻 Programación</h3>
-
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=godot,c,cpp,python&perline=12" />
-  </a>
-</p>
-
-<h3 align="center">🎮 Desarrollo</h3>
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=godot,androidstudio,linux,windows,vscode&perline=12" />
-  </a>
-</p>
-
-<h3 align="center">🎨 Arte y 3D</h3>
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=blender&perline=12" />
-  </a>
-  <img src="https://images.seeklogo.com/logo-png/51/2/krita-logo-png_seeklogo-510258.png" width="48" height="48" alt="Krita" />
-  <img src="https://upload.wikimedia.org/wikipedia/commons/6/6d/Medibang_logo.svg" width="48" height="48" alt="MediBang Paint" />
-</p>
-
-<h3 align="center">🖌️ Diseño</h3>
-
-<p align="center">
-  <img src="https://media.inkscape.org/static/images/inkscape-logo.svg" width="48" height="48" alt="Inkscape" />
-  <img src="https://upload.wikimedia.org/wikipedia/commons/6/67/The_GIMP_icon_-_v3.0.svg" width="48" height="48" alt="GIMP" />
-</p>
-
-<h3 align="center">🎧 Audio</h3>
-
-<p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/f/f6/Audacity_Logo.svg" width="48" height="48" alt="Audacity" />
+  <img src="./tools_background.svg" width="100%" alt="Tecnologías y herramientas — panel animado morado y negro">
 </p>
 
 <p align="center">
