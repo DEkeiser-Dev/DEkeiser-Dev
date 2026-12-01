@@ -1,28 +1,53 @@
 <p align="center">
   <img src="./header.svg" width="100%" alt="Hola, soy Dekeiser">
 </p>
+
 <p align="center">
   <img src="./roles.svg" width="100%" alt="Programador, artista digital, modelador 3D y animador">
 </p>
+
 <p align="center">
   <img src="./led_line.svg" width="100%" alt="LED divider">
 </p>
 
-[![GitHub Contributions](https://gh-heat.anishroy.com/api/DEkeiser-Dev/svg?colors=000000,1c0d40,351580,5122bf,702fff&darkMode=true&bg=000000&radius=4&borderWidth=1&borderColor=1c0d40)](https://github.com/DEkeiser-Dev)
+<p align="center">
+  <a href="https://www.youtube.com/channel/UC9P0w-mYzcRmdUkDf2m0jTg/">
+    <img src="https://img.shields.io/badge/YouTube-702FFF?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube">
+  </a>
+  <a href="https://play.google.com/store/apps/dev?id=7541824526812591073">
+    <img src="https://img.shields.io/badge/Google%20Play-702FFF?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play">
+  </a>
+  <a href="mailto:contactodekeiser@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-702FFF?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
+  </a>
+  <a href="https://vm.tiktok.com/ZS92ANBxrKv9d-tsLQS/">
+    <img src="https://img.shields.io/badge/TikTok-702FFF?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok">
+  </a>
+</p>
 
-[![YouTube](https://img.shields.io/badge/YouTube-702FFF?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UC9P0w-mYzcRmdUkDf2m0jTg/)
-[![Google Play](https://img.shields.io/badge/Google%20Play-702FFF?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/dev?id=7541824526812591073)
-[![Gmail](https://img.shields.io/badge/Gmail-702FFF?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contactodekeiser@gmail.com)
-[![TikTok](https://img.shields.io/badge/TikTok-702FFF?style=for-the-badge&logo=tiktok&logoColor=white)](https://vm.tiktok.com/ZS92ANBxrKv9d-tsLQS/)
+<p align="center">
+  <a href="https://github.com/DEkeiser-Dev">
+    <img src="https://gh-heat.anishroy.com/api/DEkeiser-Dev/svg?colors=000000,1c0d40,351580,5122bf,702fff&darkMode=true&bg=000000&radius=4&borderWidth=1&borderColor=1c0d40" alt="GitHub Contributions">
+  </a>
+</p>
+
+---
+
 ## 🧑‍💻 Sobre mí
 
 <!-- Aquí puedes escribir tu presentación después -->
 
-Me interesa crear proyectos combinando **programación, arte 2D/3D, animación y desarrollo de videojuegos**.
+<p>
+Me interesa crear proyectos combinando <strong>programación, arte 2D/3D, animación y desarrollo de videojuegos</strong>.
+</p>
 
+<p>
 Actualmente estoy trabajando en proyectos personales y aprendiendo constantemente nuevas herramientas y tecnologías.
+</p>
 
-Desarrollo aplicaciones y proyectos para **Android, PC y Linux**.
+<p>
+Desarrollo aplicaciones y proyectos para <strong>Android, PC y Linux</strong>.
+</p>
 
 <p align="center">
   <img src="./led_line.svg" width="100%" alt="LED divider">
@@ -30,25 +55,25 @@ Desarrollo aplicaciones y proyectos para **Android, PC y Linux**.
 
 ## 🛠️ Tecnologías y herramientas
 
-<h2>💻 Programación</h2>
+<h3 align="center">💻 Programación</h3>
 
-<p align="left">
+<p align="center">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=godot,c,cpp,python&perline=12" />
   </a>
 </p>
 
-<h2>🎮 Desarrollo</h2>
+<h3 align="center">🎮 Desarrollo</h3>
 
-<p align="left">
+<p align="center">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=godot,androidstudio,linux,windows,vscode&perline=12" />
   </a>
 </p>
 
-<h2>🎨 Arte y 3D</h2>
+<h3 align="center">🎨 Arte y 3D</h3>
 
-<p align="left">
+<p align="center">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=blender&perline=12" />
   </a>
@@ -56,16 +81,16 @@ Desarrollo aplicaciones y proyectos para **Android, PC y Linux**.
   <img src="https://upload.wikimedia.org/wikipedia/commons/6/6d/Medibang_logo.svg" width="48" height="48" alt="MediBang Paint" />
 </p>
 
-<h2>🖌️ Diseño</h2>
+<h3 align="center">🖌️ Diseño</h3>
 
-<p align="left">
+<p align="center">
   <img src="https://media.inkscape.org/static/images/inkscape-logo.svg" width="48" height="48" alt="Inkscape" />
   <img src="https://upload.wikimedia.org/wikipedia/commons/6/67/The_GIMP_icon_-_v3.0.svg" width="48" height="48" alt="GIMP" />
 </p>
 
-<h2>🎧 Audio</h2>
+<h3 align="center">🎧 Audio</h3>
 
-<p align="left">
+<p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/f/f6/Audacity_Logo.svg" width="48" height="48" alt="Audacity" />
 </p>
 
@@ -75,7 +100,11 @@ Desarrollo aplicaciones y proyectos para **Android, PC y Linux**.
 
 ## 📊 GitHub Stats
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=DEkeiser-Dev&theme=dark&hide_border=true&ring=702FFF&fire=702FFF&currStreakLabel=702FFF&sideLabels=702FFF&dates=702FFF)](https://git.io/streak-stats)
+<p align="center">
+  <a href="https://git.io/streak-stats">
+    <img src="https://github-readme-streak-stats.herokuapp.com?user=DEkeiser-Dev&theme=dark&hide_border=true&ring=702FFF&fire=702FFF&currStreakLabel=702FFF&sideLabels=702FFF&dates=702FFF" alt="GitHub Streak">
+  </a>
+</p>
 
 <p align="center">
   <img src="./led_line.svg" width="100%" alt="LED divider">
@@ -101,7 +130,12 @@ Aplicación para medir la velocidad de clics por segundo (CPS), desarrollada con
   <img src="./led_line.svg" width="100%" alt="LED divider">
 </p>
 
+<p align="center">
+
 ### 💜 Gracias por visitar mi perfil
 
 ```text
 Code • Create • Animate • Repeat
+```
+
+</p>
