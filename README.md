@@ -34,11 +34,8 @@
 <p align="center">
   <img src="./led_line.svg" width="100%" alt="LED divider">
 </p>
----
 
 ## 🧑‍💻 Sobre mí
-
-<!-- Aquí puedes escribir tu presentación después -->
 
 <p>
 Me interesa crear proyectos combinando <strong>programación, arte 2D/3D, animación y desarrollo de videojuegos</strong>.
@@ -127,7 +124,6 @@ Aplicación para medir la velocidad de clics por segundo (CPS), desarrollada con
 
 🔗 [Ver proyecto en GitHub](https://github.com/DEkeiser-Dev/Click_Speed)
 
----
 
 <p align="center">
   <img src="./led_line.svg" width="100%" alt="LED divider">
