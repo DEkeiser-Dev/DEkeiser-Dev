@@ -78,9 +78,7 @@ Desarrollo proyectos para <strong>Android, PC y Linux.
 <h3 align="center">🎨 Arte y 3D</h3>
 
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=blender&perline=12" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=blender&perline=12" />
   <img src="https://images.seeklogo.com/logo-png/51/2/krita-logo-png_seeklogo-510258.png" width="48" height="48" alt="Krita" />
   <img src="https://upload.wikimedia.org/wikipedia/commons/6/6d/Medibang_logo.svg" width="48" height="48" alt="MediBang Paint" />
 </p>
