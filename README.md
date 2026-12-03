@@ -38,15 +38,19 @@
 ## 🧑‍💻 Sobre mí
 
 <p>
-Me interesa crear proyectos combinando <strong>programación, arte 2D/3D, animación y desarrollo de videojuegos</strong>.
+Me interesa desarrollar proyectos que me permitan fortalecer y combinar mis habilidades creativas y técnicas, especialmente en <strong>programación, animación, modelado 3D, arte 2D y diseño</strong> en general.
 </p>
 
 <p>
-Actualmente estoy trabajando en proyectos personales y aprendiendo constantemente nuevas herramientas y tecnologías.
+Desde 2020 he estado explorando y aprendiendo en estas disciplinas. No me considero un experto ni pretendo serlo todavía; entiendo que cada habilidad requiere tiempo, práctica y dedicación. Sin embargo, los conocimientos que aplico hoy son el resultado de varios años de aprendizaje, experimentación y desarrollo, no de algo que haya comenzado ayer.
 </p>
 
 <p>
-Desarrollo aplicaciones y proyectos para <strong>Android, PC y Linux</strong>.
+Mi objetivo es seguir aprendiendo cada día, descubrir nuevas herramientas y adquirir experiencia que pueda aplicar en proyectos futuros. Sé que todavía tengo mucho por mejorar, pero cada paso forma parte de un proceso que quiero continuar construyendo.
+</p>
+
+<p>
+Desarrollo proyectos para <strong>Android, PC y Linux.
 </p>
 
 <p align="center">
